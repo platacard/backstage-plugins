@@ -34,15 +34,15 @@
     "@backstage/cli-defaults": "backstage:^",
     "@backstage/e2e-test-utils": "backstage:^",
     "@changesets/changelog-github": "^2.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@jest/environment-jsdom-abstract": "^30.5.2",
     "@octokit/rest": "^19.0.3",
-    "@playwright/test": "^1.63.0",
+    "@playwright/test": "^1.65.2",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
     "jsdom": "^31.0.1",
     "node-gyp": "^13.1.0",
-    "prettier": "^3.9.8",
+    "prettier": "^3.10.2",
     "typescript": "~5.8.0"
   },
   "resolutions": {
